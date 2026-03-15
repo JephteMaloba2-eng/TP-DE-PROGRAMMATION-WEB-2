@@ -9,15 +9,15 @@
 <body>
     <div id="contact">
         <h2>Formulaire de contact</h2>
-        <form action="">
-            <label>NOM</label>
-            <input type="text" placeholder=" NOM COMPLET">
-            <label>EMAIL</label>
-            <input type="email">
-            <label>Message</label>  
-            <textarea id="Message"></textarea>     
+        <form action="Traitement.php" method="POST">
+            <label for="nom">NOM</label>
+            <input type="text" name="nom" placeholder=" NOM COMPLET">
+            <label for="email">EMAIL</label>
+            <input type="email" name="email">
+            <label for="message" >Message</label>  
+            <textarea id="Message" name="message"></textarea>     
         </form>
-        <button type="submit">ENVOYER</button>
+        <input class="button" type="submit" name="ENVOYER" value="ENVOYER">
     </div>
             
 </body>
